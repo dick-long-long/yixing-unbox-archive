@@ -50,7 +50,7 @@ function show(w, drawn) {
    <p>${drawn ? '本次抽中 · 已收藏 ×' + count(w) : '异形志系列角色'}</p>
    <button class="ar preview">查看 3D 模型</button>
    <a class="external" href="${viewerURL.href}" target="_blank" rel="noopener">独立打开 3D / AR ↗</a>
-   <img class="qr" src="art-${w.id}-qr.png" alt="${w.name} AR 二维码">
+   <img class="qr" src="art-${w.id}-qr.png?v=f854d2d7" alt="${w.name} AR 二维码">
    <p class="guide">用手机相机扫码，在查看器中点右下角按钮进入 AR。</p>
    <button class="again">再抽一盒</button>
   </div>`;
